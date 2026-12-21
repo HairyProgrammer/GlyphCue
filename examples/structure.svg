@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="340" viewBox="0 0 1260 340" role="img" aria-labelledby="title desc">
+  <title id="title">A synthetic fork and its reference topology</title>
+  <desc id="desc">The input moves eight pixels right and five pixels down from the reference. Eleven rows are missing from its stem. The reference graph contains three endpoints and one junction. Each of the three edges is sampled at six positions, including its ends.</desc>
+  <rect width="1260" height="340" fill="#faf8f1"/>
+
+  <!-- The three drawings use the same scale and reference baseline. -->
+  <g fill="none" stroke="#c3c8bf" stroke-width="1.5">
+    <path stroke-dasharray="4 7" d="M52 42.6H756 M52 251.4H756"/>
+    <path d="M52 35.6v14 M52 244.4v14 M756 35.6v14 M756 244.4v14"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#203436" stroke-width="10" d="M93.6 42.6 180 129 266.4 42.6 M180 129V251.4"/>
+    <path stroke="#939f9a" stroke-width="4" stroke-dasharray="5 9" d="M428.6 42.6 443 57 M515 129 601.4 42.6 M515 129V251.4"/>
+    <path stroke="#203436" stroke-width="10" d="M447.8 54.6 534.2 141 620.6 54.6 M534.2 141V161.2 M534.2 197.6V263.4"/>
+  </g>
+  <path stroke="#bd492e" stroke-width="2.25" fill="none" d="M546 166.2h19 M546 192.6h19 M560 166.2v26.4"/>
+
+  <!-- Interior samples follow the rounded positions on the discrete edges. -->
+  <g transform="translate(24 0)">
+    <g fill="none" stroke="#203436" stroke-width="3.3">
+      <path d="M785.6 42.6 872 129 958.4 42.6 M872 129V251.4"/>
+    </g>
+    <g fill="#203436">
+      <circle cx="802.4" cy="59.4" r="5.5"/>
+      <circle cx="819.2" cy="76.2" r="5.5"/>
+      <circle cx="838.4" cy="95.4" r="5.5"/>
+      <circle cx="855.2" cy="112.2" r="5.5"/>
+      <circle cx="888.8" cy="112.2" r="5.5"/>
+      <circle cx="905.6" cy="95.4" r="5.5"/>
+      <circle cx="924.8" cy="76.2" r="5.5"/>
+      <circle cx="941.6" cy="59.4" r="5.5"/>
+      <circle cx="872" cy="153" r="5.5"/>
+      <circle cx="872" cy="177" r="5.5"/>
+      <circle cx="872" cy="203.4" r="5.5"/>
+      <circle cx="872" cy="227.4" r="5.5"/>
+    </g>
+    <g fill="#faf8f1" stroke="#bd492e" stroke-width="4">
+      <circle cx="785.6" cy="42.6" r="10"/>
+      <circle cx="958.4" cy="42.6" r="10"/>
+      <circle cx="872" cy="251.4" r="10"/>
+    </g>
+    <circle cx="872" cy="129" r="13" fill="#bd492e" stroke="#faf8f1" stroke-width="2.5"/>
+    <g fill="none" stroke-width="1.8">
+      <path stroke="#bd492e" d="M977 42.6H1028 M893 129H1028"/>
+      <path stroke="#687977" d="M885 203.4H1028"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#203436">
+    <g fill="#a63e26">
+      <text x="579" y="187">11 px gap</text>
+      <text x="1066" y="50">Endpoint</text>
+      <text x="1066" y="136.5">Junction</text>
+    </g>
+    <text x="1066" y="211">Edge sample</text>
+    <g font-size="27" text-anchor="middle" font-weight="600">
+      <text x="180" y="309">Reference</text>
+      <text x="525" y="309">Shifted input</text>
+      <text x="896" y="309">Reference topology</text>
+    </g>
+  </g>
+</svg>
